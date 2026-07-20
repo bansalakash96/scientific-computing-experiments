@@ -1,0 +1,51 @@
+LinkedIN Post 1 - 
+
+-> Even if there is one person who finds my post helpful, I will be happy. And if people are putting comments, that is even more great.
+
+Starting my LinkedIN Journey -
+
+This post is about doing a comparitive study of how important it is to be careful 
+about which data type you are using to generate your data
+ while doing Scientific Computations 
+in a data file when you are actually writing to a data file, 
+because that will directly affect the size of the file. 
+
+
+
+
+-----------------------------------------------------------------------------------------------------------------------------------------
+
+-> RESULTS : 
+
+Case 1 :
+
+Array a = 
+0 3.14286 6.28571 9.42857 12.5714
+
+-> Size of file (When the fields are in Double Precision) = 34 bytes
+-> Size of file (When the fields are in Single Precision) = 34 bytes
+
+-> Because the File does not store a double or float. It stores characters.
+
+-> Writing float instead of double to a text file does not significantly reduce the file size
+ because the file stores characters,
+   not the in-memory binary representation of the numbers.
+
+
+-> When writing in Binary Representation:
+-> Size of file (When the fields are in Double Precision) = 40 bytes (8 bytes x 5)
+-> Size of file (When the fields are in Single Precision) = 20 bytes (4 bytes x 5)
+
+
+-------------------------------------------------------------------------------------------------------------------
+
+akash_dell@pop-os:~/Dell_G15/Scratch/Assignment_1/Q1$ ls -lh binary_data_file_double.dat binary_data_file_float.dat 
+-rw-rw-r-- 1 akash_dell akash_dell 40 Jul  9 12:08 binary_data_file_double.dat
+-rw-rw-r-- 1 akash_dell akash_dell 20 Jul  9 12:08 binary_data_file_float.dat
+
+-------------------------------------------------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------------------------------------------------------------------
+
+
+
